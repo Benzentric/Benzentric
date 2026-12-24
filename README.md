@@ -3,7 +3,9 @@
 # 𝔅𝔢𝔫𝔷𝔢𝔫𝔱𝔯𝔦𝔠
 
 `STATUS: TRAINING PHASE`
-! [Training phase] (shaking-computer.gif
+! [Training phase] 
+
+(shaking-computer.gif)
 ---
 
 ### Currently in the training phase.
