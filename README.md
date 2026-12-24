@@ -1,17 +1,21 @@
+<div align="center">
+
 # 𝔅𝔢𝔫𝔷𝔢𝔫𝔱𝔯𝔦𝔠
 
-```text
-STATUS: TRAINING PHASE
-```
+`STATUS: TRAINING PHASE`
 
-Currently in the training phase.
+---
+
+### Currently in the training phase.
 
 Soon, I’ll be building ridiculous things with software.  
 Also learning how to skateboard.
 
-A lot of the work is still under construction.
+**A lot of the work is still under construction.**
 
-The videos will explain the rest.
+*The videos will explain the rest.*
+
+</div>
 
 <!--
 **Benzentric/Benzentric** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
