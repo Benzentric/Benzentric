@@ -2,7 +2,7 @@
 
 # 𝔅𝔢𝔫𝔷𝔢𝔫𝔱𝔯𝔦𝔠
 
-![Training phase](shaking-computer.gif)
+![Training phase](eating-food.gif)
 
 **A lot of the work is still under construction.**
 
