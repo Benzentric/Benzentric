@@ -4,6 +4,6 @@
 
 ![Training phase](eating-food.gif)
 
-**still under construction**
+**under construction**
 
 </div>
